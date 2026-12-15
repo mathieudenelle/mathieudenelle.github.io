@@ -59,15 +59,15 @@ git init
 git add .
 git commit -m "Portfolio BUT GEII"
 git branch -M main
-git remote add origin https://github.com/TON-PSEUDO/portfolio.git
+git remote add origin https://github.com/mathieudenelle/mathieudenelle.github.io.git
 git push -u origin main
 ```
 
 3. Sur GitHub : **Settings → Pages → Build and deployment → Source : Deploy from a branch**,
    branche `main`, dossier `/ (root)`, **Save**.
-4. Après une à deux minutes, le site est en ligne à `https://TON-PSEUDO.github.io/portfolio/`.
+4. Après une à deux minutes, le site est en ligne à `https://mathieudenelle.github.io/`.
 
-Astuce : si le dépôt s'appelle `TON-PSEUDO.github.io`, l'adresse devient simplement `https://TON-PSEUDO.github.io/`.
+Le dépôt s'appelle `mathieudenelle.github.io` : c'est ce nom qui donne l'adresse courte.
 
 Pour publier une modification : `git add .`, `git commit -m "…"`, `git push`.
 
